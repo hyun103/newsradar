@@ -1,0 +1,656 @@
+{
+  "branding": {
+    "title": "新闻雷达 · 每日简报",
+    "subtitle": "NewsRadar Daily Brief",
+    "doc_title": "新闻雷达资讯",
+    "tagline": "本刊由 NewsRadar 自动生成，事实以原始来源为准"
+  },
+  "paths": {
+    "data_dir": "data",
+    "archive_dir": "archive"
+  },
+  "http": {
+    "timeout": 15,
+    "concurrency": 12,
+    "verify_tls": true,
+    "user_agent": "Mozilla/5.0 (compatible; NewsRadar/1.0)"
+  },
+  "proxy": {
+    "url": "",
+    "direct_domains": [
+      "arstechnica.com",
+      "engadget.com",
+      "wired.com",
+      "oilprice.com",
+      "hellenicshippingnews.com",
+      "technologyreview.com",
+      "france24.com",
+      "npr.org",
+      "cbsnews.com",
+      "corriere.it",
+      "kyivpost.com",
+      "aa.com.tr",
+      "yna.co.kr",
+      "rt.com",
+      "africanews.com",
+      "premiumtimesng.com",
+      "allafrica.com",
+      "batimes.com.ar"
+    ]
+  },
+  "sections": [
+    {
+      "key": "geo",
+      "name": "今日地缘焦点",
+      "nav": "地缘焦点",
+      "emoji": "🌍",
+      "color": "#ff6b35",
+      "paper_color": "#9c2b1b",
+      "numbered": true
+    },
+    {
+      "key": "china",
+      "name": "外媒看中国",
+      "nav": "外媒看中国",
+      "emoji": "🌐",
+      "color": "#54a8ff",
+      "paper_color": "#1c3f6e"
+    },
+    {
+      "key": "comm",
+      "name": "大宗商品动态",
+      "nav": "大宗商品",
+      "emoji": "🛢️",
+      "color": "#f6bc4d",
+      "paper_color": "#8a6414"
+    },
+    {
+      "key": "tech",
+      "name": "科技圈值得关注的事",
+      "nav": "科技",
+      "emoji": "🔬",
+      "color": "#45d6b0",
+      "paper_color": "#155e52"
+    },
+    {
+      "key": "clim",
+      "name": "气候环境动态",
+      "nav": "气候",
+      "emoji": "🌡️",
+      "color": "#85cc74",
+      "paper_color": "#4a6b28"
+    },
+    {
+      "key": "health",
+      "name": "疫情/健康动态",
+      "nav": "健康",
+      "emoji": "🦠",
+      "color": "#a78bfa",
+      "paper_color": "#6b3a63"
+    },
+    {
+      "key": "other",
+      "name": "其他值得注意的条目",
+      "nav": "其他",
+      "emoji": "📍",
+      "color": "#a78bfa",
+      "paper_color": "#6b4a2f"
+    }
+  ],
+  "feeds": [
+    {
+      "name": "BBC News",
+      "url": "https://feeds.bbci.co.uk/news/rss.xml",
+      "section": "geo",
+      "region": "欧洲",
+      "country": "英国",
+      "authority": 1.0,
+      "enabled": true
+    },
+    {
+      "name": "BBC Chinese",
+      "url": "https://www.bbc.com/zhongwen/simp/index.xml",
+      "section": "geo",
+      "region": "欧洲",
+      "country": "英国",
+      "authority": 0.5,
+      "enabled": true
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/rss",
+      "section": "geo",
+      "region": "欧洲",
+      "country": "英国",
+      "authority": 1.0,
+      "enabled": true
+    },
+    {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "section": "geo",
+      "region": "中东",
+      "country": "卡塔尔",
+      "authority": 1.0,
+      "enabled": true
+    },
+    {
+      "name": "CBS News",
+      "url": "https://www.cbsnews.com/latest/rss",
+      "section": "geo",
+      "region": "北美",
+      "country": "美国",
+      "authority": 0.9,
+      "enabled": true
+    },
+    {
+      "name": "NBC News",
+      "url": "https://www.nbcnews.com/feed",
+      "section": "geo",
+      "region": "北美",
+      "country": "美国",
+      "authority": 0.9,
+      "enabled": true
+    },
+    {
+      "name": "NPR News",
+      "url": "https://feeds.npr.org/1001/rss.xml",
+      "section": "geo",
+      "region": "北美",
+      "country": "美国",
+      "authority": 0.9,
+      "enabled": true
+    },
+    {
+      "name": "France 24",
+      "url": "https://www.france24.com/en/rss",
+      "section": "geo",
+      "region": "欧洲",
+      "country": "法国",
+      "authority": 0.9,
+      "enabled": true
+    },
+    {
+      "name": "Le Figaro",
+      "url": "https://www.lefigaro.fr/rss/figaro_actualites.xml",
+      "section": "geo",
+      "region": "欧洲",
+      "country": "法国",
+      "authority": 0.7,
+      "enabled": true
+    },
+    {
+      "name": "Corriere della Sera",
+      "url": "https://www.corriere.it/rss/homepage.xml",
+      "section": "geo",
+      "region": "欧洲",
+      "country": "意大利",
+      "authority": 0.7,
+      "enabled": true
+    },
+    {
+      "name": "Kyiv Post",
+      "url": "https://www.kyivpost.com/feed",
+      "section": "geo",
+      "region": "欧洲",
+      "country": "乌克兰",
+      "authority": 0.7,
+      "enabled": true
+    },
+    {
+      "name": "Arab News",
+      "url": "https://www.arabnews.com/rss.xml",
+      "section": "geo",
+      "region": "中东",
+      "country": "沙特",
+      "authority": 0.7,
+      "enabled": true
+    },
+    {
+      "name": "韩联社 YNA",
+      "url": "https://www.yna.co.kr/rss/news.xml",
+      "section": "geo",
+      "region": "东亚",
+      "country": "韩国",
+      "authority": 0.6,
+      "enabled": true
+    },
+    {
+      "name": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/feed/",
+      "section": "geo",
+      "region": "东亚",
+      "country": "日本",
+      "authority": 0.7,
+      "enabled": true
+    },
+    {
+      "name": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms",
+      "section": "geo",
+      "region": "南亚",
+      "country": "印度",
+      "authority": 0.8,
+      "enabled": true
+    },
+    {
+      "name": "CNA (Channel News Asia)",
+      "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml",
+      "section": "geo",
+      "region": "东南亚",
+      "country": "新加坡",
+      "authority": 0.8,
+      "enabled": true
+    },
+    {
+      "name": "The Straits Times",
+      "url": "https://www.straitstimes.com/news/asia/rss.xml",
+      "section": "geo",
+      "region": "东南亚",
+      "country": "新加坡",
+      "authority": 0.8,
+      "enabled": true
+    },
+    {
+      "name": "BBC Africa",
+      "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+      "section": "geo",
+      "region": "非洲",
+      "country": "英国",
+      "authority": 1.0,
+      "enabled": true
+    },
+    {
+      "name": "Africanews",
+      "url": "https://www.africanews.com/feed/",
+      "section": "geo",
+      "region": "非洲",
+      "country": "法国",
+      "authority": 0.7,
+      "enabled": true
+    },
+    {
+      "name": "Premium Times Nigeria",
+      "url": "https://www.premiumtimesng.com/feed",
+      "section": "geo",
+      "region": "非洲",
+      "country": "尼日利亚",
+      "authority": 0.7,
+      "enabled": true
+    },
+    {
+      "name": "AllAfrica",
+      "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf",
+      "section": "geo",
+      "region": "非洲",
+      "country": "美国",
+      "authority": 0.6,
+      "enabled": true
+    },
+    {
+      "name": "Buenos Aires Times",
+      "url": "https://www.batimes.com.ar/feed",
+      "section": "geo",
+      "region": "南美",
+      "country": "阿根廷",
+      "authority": 0.7,
+      "enabled": true
+    },
+    {
+      "name": "RT News",
+      "url": "https://www.rt.com/rss/",
+      "section": "geo",
+      "region": "欧洲",
+      "country": "俄罗斯",
+      "authority": 0.4,
+      "enabled": true
+    },
+    {
+      "name": "OilPrice.com",
+      "url": "https://oilprice.com/rss/main",
+      "section": "comm",
+      "region": "全球",
+      "country": "国际",
+      "authority": 0.7,
+      "enabled": true
+    },
+    {
+      "name": "Hellenic Shipping",
+      "url": "https://www.hellenicshippingnews.com/feed",
+      "section": "comm",
+      "region": "全球",
+      "country": "国际",
+      "authority": 0.7,
+      "enabled": true
+    },
+    {
+      "name": "BBC Business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "section": "comm",
+      "region": "全球",
+      "country": "英国",
+      "authority": 0.9,
+      "enabled": true
+    },
+    {
+      "name": "BBC Tech",
+      "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "section": "tech",
+      "region": "全球",
+      "country": "英国",
+      "authority": 1.0,
+      "enabled": true
+    },
+    {
+      "name": "MIT Tech Review",
+      "url": "https://www.technologyreview.com/feed",
+      "section": "tech",
+      "region": "全球",
+      "country": "美国",
+      "authority": 0.9,
+      "enabled": true
+    },
+    {
+      "name": "Wired",
+      "url": "https://www.wired.com/feed/rss",
+      "section": "tech",
+      "region": "全球",
+      "country": "美国",
+      "authority": 0.9,
+      "enabled": true
+    },
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/feed",
+      "section": "tech",
+      "region": "全球",
+      "country": "美国",
+      "authority": 0.9,
+      "enabled": true
+    },
+    {
+      "name": "Engadget",
+      "url": "https://www.engadget.com/rss",
+      "section": "tech",
+      "region": "全球",
+      "country": "美国",
+      "authority": 0.6,
+      "enabled": true
+    },
+    {
+      "name": "BBC Science & Environment",
+      "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "section": "clim",
+      "region": "全球",
+      "country": "英国",
+      "authority": 0.5,
+      "enabled": true
+    },
+    {
+      "name": "Nature Climate Change",
+      "url": "https://www.nature.com/nclimate.rss",
+      "section": "clim",
+      "region": "全球",
+      "country": "国际",
+      "authority": 0.5,
+      "enabled": true
+    },
+    {
+      "name": "WHO News",
+      "url": "https://www.who.int/rss-feeds/news-english.xml",
+      "section": "health",
+      "region": "全球",
+      "country": "国际",
+      "authority": 0.5,
+      "enabled": true
+    },
+    {
+      "name": "Outbreak News Today",
+      "url": "https://outbreaknewstoday.com/feed/",
+      "section": "health",
+      "region": "全球",
+      "country": "美国",
+      "authority": 0.5,
+      "enabled": true
+    }
+  ],
+  "scoring": {
+    "keywords": [
+      "iran",
+      "trump",
+      "putin",
+      "zelensky",
+      "us-iran",
+      "nuclear",
+      "russia",
+      "ukraine",
+      "china",
+      "taiwan",
+      "nato",
+      "eu",
+      "macron",
+      "israel",
+      "gaza",
+      "lebanon",
+      "world cup",
+      "spacex",
+      "elon",
+      "ai ",
+      "openai",
+      "anthropic",
+      "stock market",
+      "spacex ipo",
+      "trillionaire",
+      "knicks",
+      "nba",
+      "crimea",
+      "strait of hormuz",
+      "oil price",
+      "sanctions",
+      "shipping",
+      "drone",
+      "strike",
+      "missile",
+      "cyber",
+      "hack",
+      "chip",
+      "semiconductor",
+      "climate",
+      "flood",
+      "heatwave",
+      "wildfire",
+      "drought",
+      "fusion",
+      "energy",
+      "pandemic",
+      "outbreak",
+      "virus",
+      "disease",
+      "vaccine",
+      "epidemic",
+      "mpox",
+      "h5n1",
+      "dengue",
+      "covid",
+      "war",
+      "peace",
+      "deal",
+      "summit",
+      "south china sea",
+      "indopacific",
+      "british",
+      "uk ",
+      "france",
+      "germany",
+      "brazil",
+      "india",
+      "japan",
+      "korea",
+      "switzerland",
+      "scotland",
+      "haiti",
+      "qatar",
+      "turkiye",
+      "australia",
+      "africa",
+      "nigeria",
+      "kenya",
+      "egypt",
+      "south africa",
+      "ghana",
+      "ethiopia",
+      "congo",
+      "pakistan",
+      "bangladesh",
+      "sri lanka",
+      "nepal",
+      "indonesia",
+      "philippines",
+      "vietnam",
+      "thailand",
+      "malaysia",
+      "myanmar",
+      "singapore",
+      "argentina",
+      "chile",
+      "mexico",
+      "colombia",
+      "venezuela",
+      "latin america",
+      "asean",
+      "saarc",
+      "african union",
+      "monsoon",
+      "election",
+      "protest",
+      "coup"
+    ],
+    "default_authority": 0.5,
+    "deep_dive_bonus": 10,
+    "section_bonus": {
+      "clim": 3,
+      "health": 3
+    },
+    "long_title": {
+      "min_chars": 80,
+      "factor": 1.1
+    },
+    "age_decay": [
+      {
+        "older_than_days": 30,
+        "factor": 0.15
+      },
+      {
+        "older_than_days": 7,
+        "factor": 0.4
+      },
+      {
+        "older_than_days": 3,
+        "factor": 0.75
+      }
+    ]
+  },
+  "diversity": {
+    "top_n": 80,
+    "max_per_source": 5,
+    "region_floor": {
+      "enabled": true,
+      "section": "geo",
+      "min_per_region": 3
+    }
+  },
+  "dedup": {
+    "simhash": false,
+    "simhash_max_distance": 3
+  },
+  "deep_dive": {
+    "enabled": true,
+    "top_n": 10,
+    "max_chars": 2000
+  },
+  "watch": {
+    "enabled": true,
+    "section": "china",
+    "days": 2,
+    "max_items": 60,
+    "keywords": [
+      "\\bChina\\b",
+      "\\bChinese\\b",
+      "\\bBeijing\\b",
+      "\\bXi Jinping\\b",
+      "\\bPRC\\b",
+      "\\bTaiwan",
+      "\\bHong Kong\\b",
+      "\\bXinjiang\\b",
+      "\\bUyghur",
+      "\\bTibet",
+      "\\bHuawei\\b",
+      "\\bRenminbi\\b",
+      "\\byuan\\b",
+      "\\bCCP\\b",
+      "\\bPLA\\b",
+      "\\bShanghai\\b",
+      "\\bShenzhen\\b",
+      "\\bGuangzhou\\b",
+      "\\bNanjing\\b",
+      "\\bHainan\\b",
+      "South China Sea",
+      "Belt and Road",
+      "\\bAlibaba\\b",
+      "\\bBYD\\b",
+      "\\bCATL\\b",
+      "DeepSeek",
+      "\\bHangzhou\\b",
+      "\\bChengdu\\b",
+      "\\bTianjin\\b",
+      "\\bChongqing\\b",
+      "中国",
+      "北京",
+      "习近平",
+      "台湾",
+      "香港",
+      "新疆",
+      "华为"
+    ],
+    "exclude": [
+      "\\bChina Grove\\b",
+      "chinatown",
+      "\\bchina cup\\b",
+      "\\bporcelain\\b"
+    ]
+  },
+  "history": {
+    "enabled": true,
+    "days": 30,
+    "top": 2,
+    "min_score": 0.14
+  },
+  "editor": {
+    "mode": "agent",
+    "mechanical_per_section": 3,
+    "mechanical_max_items": 12,
+    "api": {
+      "base_url": "https://api.openai.com/v1",
+      "api_key_env": "NEWSRADAR_API_KEY",
+      "model": "gpt-4o-mini",
+      "temperature": 0.3,
+      "max_tokens": 4096,
+      "timeout": 180,
+      "max_retries": 1
+    }
+  },
+  "render": {
+    "theme": "paper",
+    "output_html": "{ymd}newsradar.html",
+    "output_txt": "{ymd}newsradar.txt",
+    "output_json": "{ymd}news.json",
+    "max_prices": 6
+  },
+  "publish": {
+    "archive": true,
+    "note_max_chars": 120
+  },
+  "deliver": {
+    "command": ""
+  }
+}

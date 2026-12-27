@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "newsradar"
+version = "1.0.0"
+description = "Self-hosted daily news radar: RSS -> rules -> AI editor -> single-file HTML brief"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["requests>=2.31"]
+
+[project.scripts]
+newsradar = "newsradar.cli:main"
+
+[tool.setuptools]
+packages = ["newsradar"]

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Fixture Atom</title>
+  <updated>2026-12-07T06:00:00Z</updated>
+  <entry>
+    <title>Open source model released with new license</title>
+    <link href="https://example.org/blog/open-model"/>
+    <summary>A lab publishes weights and benchmarks.</summary>
+    <updated>2026-12-07T04:00:00Z</updated>
+  </entry>
+  <entry>
+    <title>Taiwan chipmaker raises capital spending</title>
+    <link href="https://example.org/blog/chip-capex"/>
+    <summary>Investment up 20 percent on AI demand.</summary>
+    <updated>2026-12-07T03:00:00Z</updated>
+  </entry>
+</feed>
