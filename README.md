@@ -12,6 +12,10 @@
 - `history_search`：从过去 30 天已发布简报里召回相关旧闻，让模型给连续剧新闻补一句「※ 背景：…」
 - 版面两套主题：`paper`（复古报纸，默认）与 `dark`（深色情报简报）
 
+![样例输出](docs/assets/screenshot.png)
+
+> 样例由 [`examples/sample-news.json`](examples/sample-news.json) 渲染，完整文件见 [`examples/sample-output.html`](examples/sample-output.html)。详细用法见 **[docs/usage.md](docs/usage.md)**。
+
 ## 工作原理
 
 ```
@@ -37,7 +41,7 @@ archive/<YYYY-MM-DD>/ + 可选 deliver 命令
 
 ## 快速开始
 
-需要 Python 3.10+。
+需要 Python 3.10+。完整版（含配置改法、投递、排障）见 [docs/usage.md](docs/usage.md)。
 
 ```bash
 git clone <repo-url> && cd newsradar
@@ -208,7 +212,7 @@ newsradar/
 ├─ config.example.json 等同预设
 ├─ examples/           样例 digest、渲染结果、配置
 ├─ tests/              stdlib unittest（55 个用例）+ 夹具
-└─ docs/               配置、流程、评分、编辑契约
+└─ docs/               使用指南、配置、流程、评分、编辑契约（assets/ 为截图）
 ```
 
 ## 开发与测试
